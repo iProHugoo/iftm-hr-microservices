@@ -72,12 +72,6 @@ Ligue os serviços, cada um num terminal e na pasta dele, nesta ordem: `hr-eurek
 ./mvnw spring-boot:run
 ```
 
-O `hr-api-gataway-zuul` tem duas classes principais, então precisa saber qual usar:
-
-```bash
-./mvnw spring-boot:run -Dstart-class=com.iftm.ms.hrapigatewayzuul.HrApiGatawayZuulApplication
-```
-
 Em `http://localhost:8761` dá para ver quem já se registrou. Espere os três aparecerem antes de testar as rotas.
 
 ## Limitações
